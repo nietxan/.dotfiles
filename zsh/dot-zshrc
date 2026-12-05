@@ -107,6 +107,9 @@ bindkey "^[[1;3D" backward-word
 bindkey "^[^[[D" backward-word
 bindkey "^[b" backward-word
 
+# Rex sends shift+enter as this sequence; treat it as a plain Enter.
+bindkey '^[[27;2;13~' accept-line
+
 
 k() {
     case $1 in
