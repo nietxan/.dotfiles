@@ -144,3 +144,8 @@ k() {
 }
 
 export GPG_TTY=$(tty)
+export PATH="$(brew --prefix)/opt/gnu-tar/libexec/gnubin:$PATH"
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/niyetkhan/.local/bin:$PATH"

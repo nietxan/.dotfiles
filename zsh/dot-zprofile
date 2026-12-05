@@ -33,3 +33,7 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 
 # MacPorts Installer
 export PATH=/opt/local/bin:/opt/local/sbin:$PATH
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/niyetkhan/.local/bin:$PATH"
