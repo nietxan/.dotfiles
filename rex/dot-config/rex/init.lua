@@ -86,7 +86,7 @@ rex.action{
   end,
 }
 
--- New tab asks for a project. ctrl+s>c (tmux's new-window) opens a plain tab.
-rex.bind("cmd+t", "open_project")
+-- cmd+t keeps Rex's default plain new tab; ctrl+s>c (tmux's new-window) does
+-- the same.
 rex.bind("ctrl+s>f", "open_project")
 rex.bind("ctrl+s>c", "client.tab.new")
